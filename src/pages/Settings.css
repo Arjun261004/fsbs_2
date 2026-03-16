@@ -1,0 +1,104 @@
+.settings-page { max-width: 780px; }
+
+.settings-grid { display: flex; flex-direction: column; gap: 1.1rem; }
+
+.settings-card { padding: 1.35rem; }
+
+.settings-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+.settings-profile {
+  display: flex;
+  gap: 1.75rem;
+  align-items: flex-start;
+}
+
+.settings-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4px 15px rgba(93, 64, 55, 0.2);
+}
+
+.settings-form {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.settings-form .form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.settings-toggles { display: flex; flex-direction: column; gap: 0.65rem; }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.toggle-input {
+  width: 44px;
+  height: 24px;
+  appearance: none;
+  background: #e5e5ea;
+  border-radius: 12px;
+  position: relative;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.toggle-input::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  top: 2px;
+  left: 2px;
+  transition: left var(--transition-fast);
+}
+
+.toggle-input:checked {
+  background: var(--primary);
+}
+
+.toggle-input:checked::after {
+  left: 22px;
+}
+
+.settings-note {
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .settings-profile { flex-direction: column; align-items: center; text-align: center; }
+  .settings-form { grid-template-columns: 1fr; }
+}

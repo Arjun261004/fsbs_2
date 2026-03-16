@@ -1,0 +1,87 @@
+.help-page { max-width: 860px; }
+
+.help-resources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+  margin-bottom: 2.25rem;
+}
+
+.help-resource.faq-card {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.faq-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(93, 64, 55, 0.08);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.1rem;
+}
+
+.help-resource-card { padding: 1.75rem; text-align: center; }
+
+.help-resource-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.9rem;
+}
+
+.help-resource-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.01em;
+}
+
+.help-resource-card p { font-size: 0.78rem; color: var(--text-secondary); }
+
+.help-faq h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.faq-list { display: flex; flex-direction: column; gap: 0.55rem; }
+.faq-item { overflow: hidden; }
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  background: none;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  letter-spacing: -0.01em;
+}
+
+.faq-question:hover { color: #0A84FF; }
+
+.faq-answer {
+  padding: 0 1.1rem 1.1rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.faq-open { border-color: rgba(10, 132, 255, 0.15); }
+
+@media (max-width: 768px) { .help-resources-grid { grid-template-columns: 1fr; } }

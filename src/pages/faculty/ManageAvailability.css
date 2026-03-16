@@ -1,0 +1,47 @@
+.manage-avail { max-width: 860px; }
+
+.avail-form {
+  padding: 1.35rem;
+  margin-bottom: 1.75rem;
+}
+
+.avail-form h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+.avail-form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.avail-day-group { margin-bottom: 1.35rem; }
+
+.avail-day-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+  letter-spacing: -0.01em;
+}
+
+.avail-day-slots { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.avail-slot-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.1rem;
+}
+
+.avail-slot-time { font-size: 0.85rem; font-weight: 600; flex: 1; letter-spacing: -0.01em; }
+.avail-slot-type { font-size: 0.65rem; color: var(--text-tertiary); text-transform: capitalize; }
+
+@media (max-width: 768px) { .avail-form-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .avail-form-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,72 @@
+.manage-users { max-width: 1060px; }
+
+.mu-filters {
+  display: flex;
+  gap: 0.9rem;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1.35rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.mu-search {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 1;
+  min-width: 200px;
+  color: var(--text-secondary);
+}
+
+.mu-search .form-input { flex: 1; border: none; background: transparent; backdrop-filter: none; }
+.mu-filters .form-select { border: none; background: transparent; backdrop-filter: none; }
+
+.mu-table-wrap { overflow-x: auto; padding: 0.4rem; }
+.mu-table { width: 100%; border-collapse: collapse; }
+
+.mu-table th {
+  text-align: left;
+  padding: 0.8rem 0.9rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.mu-table td {
+  padding: 0.8rem 0.9rem;
+  font-size: 0.85rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.mu-user-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 500;
+}
+
+.mu-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.mu-email { color: var(--text-secondary); font-size: 0.78rem; }
+
+.mu-table code {
+  background: rgba(0, 0, 0, 0.03);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+}

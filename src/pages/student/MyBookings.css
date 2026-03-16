@@ -1,0 +1,72 @@
+.my-bookings { max-width: 860px; }
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.booking-row {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.1rem 1.35rem;
+  box-shadow: 0 4px 12px rgba(93, 64, 55, 0.15);
+}
+
+.booking-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0A84FF, #5AC8FA);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.mb-item-status.confirmed {
+  background: rgba(93, 64, 55, 0.08);
+  color: var(--primary);
+  border: 1px solid rgba(93, 64, 55, 0.15);
+}
+
+.booking-info { flex: 1; min-width: 0; }
+
+.booking-name { font-size: 0.9rem; font-weight: 600; letter-spacing: -0.01em; }
+
+.booking-meta {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 0.2rem;
+}
+
+.booking-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.booking-reason {
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  font-style: italic;
+  margin-top: 0.3rem;
+}
+
+.booking-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .booking-row { flex-direction: column; align-items: flex-start; gap: 0.65rem; }
+  .booking-actions { width: 100%; justify-content: space-between; }
+}

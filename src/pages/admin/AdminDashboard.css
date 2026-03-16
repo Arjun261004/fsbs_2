@@ -1,0 +1,23 @@
+.admin-user-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.admin-user-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+}
+
+.admin-config-list { display: flex; flex-direction: column; gap: 0.65rem; }
+
+.config-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(93, 64, 55, 0.02);
+}
+
+.config-label { font-size: 0.78rem; color: var(--text-secondary); }
+.config-value { font-size: 0.85rem; font-weight: 600; letter-spacing: -0.01em; }

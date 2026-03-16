@@ -1,0 +1,18 @@
+.dashboard-layout {
+  min-height: 100vh;
+}
+
+.dashboard-main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--topnav-height);
+  padding: 1.75rem;
+  min-height: calc(100vh - var(--topnav-height));
+  animation: fadeIn 0.35s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    margin-left: 0;
+    padding: 1.25rem;
+  }
+}

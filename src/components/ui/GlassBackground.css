@@ -1,0 +1,98 @@
+.glass-bg-container {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--bg-gradient);
+  transition: background var(--transition-slow);
+}
+
+.glass-bg-mesh {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 10% 40%, rgba(120, 53, 15, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse at 90% 10%, rgba(180, 83, 9, 0.06) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 90%, rgba(253, 248, 246, 0.95) 0%, transparent 50%);
+  opacity: 0.95;
+}
+
+.glass-bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px); /* Increased blur for world-class diffusion */
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  transition: background var(--transition-slow);
+}
+
+.blob-1 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--blob-1), transparent 70%);
+  top: -15%;
+  left: -10%;
+  animation: blobFloat1 25s ease-in-out infinite alternate;
+}
+
+.blob-2 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, var(--blob-2), transparent 70%);
+  top: 5%;
+  right: -5%;
+  animation: blobFloat2 30s ease-in-out infinite alternate;
+}
+
+.blob-3 {
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, var(--blob-3), transparent 70%);
+  bottom: 0%;
+  left: 10%;
+  animation: blobFloat3 35s ease-in-out infinite alternate;
+}
+
+.blob-4 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, var(--blob-4), transparent 70%);
+  bottom: -10%;
+  right: 5%;
+  animation: blobFloat4 28s ease-in-out infinite alternate;
+}
+
+.blob-5 {
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, var(--blob-5), transparent 70%);
+  top: 40%;
+  left: 35%;
+  animation: blobFloat5 32s ease-in-out infinite alternate;
+}
+
+@keyframes blobFloat1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.1); }
+}
+
+@keyframes blobFloat2 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-50px, 50px) scale(1.15); }
+}
+
+@keyframes blobFloat3 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(40px, -30px) scale(1.08); }
+}
+
+@keyframes blobFloat4 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-30px, -40px) scale(1.12); }
+}
+
+@keyframes blobFloat5 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, 30px) scale(1.05); }
+}
